@@ -57,7 +57,6 @@ It is designed to work out-of-the-box on both **Linux** systems (Debian, Ubuntu,
 
 | Feature | Details |
 |---|---|
-| 🌈 Rainbow ASCII Banner | Eye-catching coloured banner with a random Anonymous quote on every launch |
 | 🔁 Automatic IP Rotation | Configurable interval (supports fractional minutes, e.g. `2.5`) |
 | 🌍 Country Exit Selection | Choose from **78 countries** as your Tor exit node (best-effort) |
 | 🚫 Country Exclusion | Exclude specific countries from being used as exit nodes |
